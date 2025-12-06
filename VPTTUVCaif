@@ -1,0 +1,14 @@
+import random
+
+words = ['apple', 'banana', 'cherry', 'dragonfruit', 'elderberry']
+chosen_word = random.choice(words)
+
+print("The chosen word is: ", chosen_word)
+
+if len(chosen_word) > 5:
+    print("The word is longer than 5 characters.")
+else:
+    print("The word is 5 characters or shorter.")
+
+for letter in chosen_word:
+    print(letter)
